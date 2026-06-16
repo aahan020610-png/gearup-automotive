@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GearUp Automotive | Premium Automobile Spare Parts Supplier</title>
+<meta name="description" content="GearUp Automotive supplies premium automobile spare parts across India. Quality parts, competitive pricing, and fast delivery.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:#0f0f10;color:#fff;overflow-x:hidden}
+header{position:fixed;top:0;width:100%;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);z-index:1000}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 8%}
+.logo{font-size:1.7rem;font-weight:700;color:#d4af37}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:100px 10%;background:linear-gradient(135deg,#111,#222,#111)}
+.hero h1{font-size:3.5rem;margin-bottom:15px}
+.hero p{font-size:1.2rem;max-width:800px;margin:auto}
+.btn{display:inline-block;margin:12px;padding:14px 28px;background:#d4af37;color:#000;text-decoration:none;border-radius:40px;font-weight:700;transition:.3s}
+.btn:hover{transform:translateY(-4px)}
+section{padding:90px 8%}
+h2{text-align:center;margin-bottom:40px;color:#d4af37;font-size:2.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.card{background:#1b1b1d;padding:25px;border-radius:18px;transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.about,.contact{text-align:center;max-width:1000px;margin:auto}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;margin-top:30px}
+.stat{background:#1b1b1d;padding:25px;border-radius:15px}
+footer{text-align:center;padding:30px;background:#080808}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;padding:16px 18px;border-radius:50%;font-size:24px;text-decoration:none}
+.reveal{opacity:0;transform:translateY(40px);transition:1s}
+.reveal.active{opacity:1;transform:none}
+input,textarea{width:100%;padding:14px;margin:10px 0;border:none;border-radius:10px}
+form{max-width:700px;margin:auto}
+button{padding:14px 28px;background:#d4af37;border:none;border-radius:30px;font-weight:bold;cursor:pointer}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">GearUp Automotive</div>
+<div>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Premium Automobile Spare Parts Delivered Across India</h1>
+<p>Trusted supplier of quality automobile spare parts for workshops, retailers, mechanics and vehicle owners. Fast service, competitive pricing and nationwide supply.</p>
+<a class="btn" href="https://wa.me/919307901482">WhatsApp Us</a>
+<a class="btn" href="#contact">Contact Us</a>
+</div>
+</section>
+
+<section id="about" class="reveal">
+<h2>About GearUp Automotive</h2>
+<div class="about">
+<p>Based in Erandwane, Pune, GearUp Automotive supplies high-quality automobile spare parts across India. Our mission is to provide reliable products, excellent support and competitive prices for every customer.</p>
+<div class="stats">
+<div class="stat"><h3>Pan India</h3><p>Supply Network</p></div>
+<div class="stat"><h3>Premium</h3><p>Quality Parts</p></div>
+<div class="stat"><h3>Fast</h3><p>Dispatch Support</p></div>
+<div class="stat"><h3>Trusted</h3><p>Customer Service</p></div>
+</div>
+</div>
+</section>
+
+<section id="products" class="reveal">
+<h2>Product Categories</h2>
+<div class="grid">
+<div class="card">Engine Components</div>
+<div class="card">Brake Systems</div>
+<div class="card">Suspension Parts</div>
+<div class="card">Filters</div>
+<div class="card">Electrical Components</div>
+<div class="card">Batteries</div>
+<div class="card">Lubricants & Fluids</div>
+<div class="card">Automotive Accessories</div>
+</div>
+</section>
+
+<section class="reveal">
+<h2>Why Choose Us</h2>
+<div class="grid">
+<div class="card">✔ Genuine Quality Products</div>
+<div class="card">✔ Competitive Pricing</div>
+<div class="card">✔ Nationwide Delivery</div>
+<div class="card">✔ Dedicated Customer Support</div>
+</div>
+</section>
+
+<section id="contact" class="reveal">
+<h2>Contact Us</h2>
+<div class="contact">
+<p><strong>Phone / WhatsApp:</strong> +91 9307901482</p>
+<p><strong>Email:</strong> gearupautomotivepune@gmail.com</p>
+<p><strong>Location:</strong> Erandwane, Pune, Maharashtra, India</p>
+<br>
+<form>
+<input placeholder="Your Name">
+<input placeholder="Phone Number">
+<textarea rows="5" placeholder="Your Requirement"></textarea>
+<button type="submit">Send Inquiry</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© 2026 GearUp Automotive. Quality Parts. Reliable Performance. Delivered Nationwide.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919307901482">💬</a>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>{
+reveals.forEach(r=>{
+const top=r.getBoundingClientRect().top;
+if(top<window.innerHeight-100){r.classList.add('active');}
+});
+});
+</script>
+
+</body>
+</html>
